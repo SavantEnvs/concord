@@ -1,0 +1,1 @@
+{"id": "1", "channel_id": "2", "content": "hello", "author": {"id": "3", "username": "bob", "discriminator": "0001", "bot": true}, "timestamp": "2021-01-01T00:00:00.000000+00:00", "mentions": [], "embeds": [{"title": "t", "fields": [{"name": "a", "value": "b"}]}], "pinned": false, "type": 0}

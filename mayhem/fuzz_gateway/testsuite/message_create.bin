@@ -1,0 +1,1 @@
+{"t":"MESSAGE_CREATE","s":2,"op":0,"d":{"id":"2","channel_id":"3","content":"hi","author":{"id":"4","username":"u","discriminator":"1"}}}
